@@ -1,0 +1,25 @@
+.services-container {
+    background: #0A0F1C;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    height: 25vh;
+    padding: 0 20px 0 20px;
+}
+
+.services-container .get-started {
+  display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.services-container .get-started p {
+    font-size: 14px;
+    font-family: Montserrat, sans-serif;
+    letter-spacing: 0;
+    color: #fff;
+    text-transform:initial;
+    margin-top: 0;
+}

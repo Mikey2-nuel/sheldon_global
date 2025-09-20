@@ -1,0 +1,113 @@
+.all-withdrawals-table-container {
+  background-color: transparent;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+.all-withdrawals-table-container h3 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: Montserrat, sans-serif;
+  letter-spacing: 0;
+  color: #fff;
+  text-transform: uppercase;
+  text-align: left;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  margin: 0 4px;
+  border: none;
+  background-color: #007bff;
+  font-family: Montserrat, sans-serif;
+  font-size: 12px;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.action-btn:hover {
+  background-color: #0056b3;
+}
+
+.pagination {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.pagination button {
+  margin: 0 4px;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  font-family: Montserrat, sans-serif;
+  background-color: white;
+  cursor: pointer;
+}
+
+.pagination .active {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  table-layout: fixed;
+}
+
+thead {
+  background-color: transparent;
+}
+
+th, td {
+  padding: 10px 5px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  font-family: Montserrat, sans-serif;
+  letter-spacing: 0;
+  color: #fff;
+   width: 180px;
+  /* border: 1px solid green; */
+}
+
+th:nth-child(4),
+td:nth-child(4) {
+  width: 300px;
+}
+
+th {
+    background-color: #0A0F1C;
+}
+
+td {
+    font-size: 12px;
+}
+
+tr:hover {
+  background-color: #0A0F1C;
+}
+
+td:last-child {
+  font-weight: bold;
+  color: #007b5e;
+}
+
+.btn-cont {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.action-btn:last-child {
+  background-color: red;
+  color: #fff;
+}

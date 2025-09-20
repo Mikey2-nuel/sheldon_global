@@ -1,0 +1,227 @@
+.all-users-table-container {
+  background-color: transparent;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.all-users-table-container h3 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: Montserrat, sans-serif;
+  letter-spacing: 0;
+  color: #fff;
+  text-transform: uppercase;
+  text-align: left;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+button {
+  padding: 0.3rem 0.6rem;
+  background-color: #00bfff;
+  font-family: Montserrat, sans-serif;
+  border: none;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0099cc;
+}
+
+.pagination {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.pagination button {
+  padding: 0.4rem 0.8rem;
+  background-color: #2a2a2a;
+  font-family: Montserrat, sans-serif;
+  color: #ccc;
+  border: none;
+  border-radius: 4px;
+}
+
+.pagination .active {
+  background-color: #00bfff;
+  color: #fff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  table-layout: fixed;
+}
+
+thead {
+  background-color: transparent;
+}
+
+th,
+td {
+  padding: 10px 5px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  font-family: Montserrat, sans-serif;
+  letter-spacing: 0;
+  color: #fff;
+  width: 130px;
+  /* border: 1px solid green; */
+}
+
+th {
+  background-color: #0a0f1c;
+}
+
+td {
+  font-size: 12px;
+}
+
+tr:hover {
+  background-color: #0a0f1c;
+}
+
+td:last-child {
+  font-weight: bold;
+  color: #007b5e;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Modal Box */
+.modal-content {
+  background: #1b213a;
+  padding: 20px 25px;
+  border-radius: 10px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+
+  /* Animation */
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Title */
+.modal-content h2,
+.modal-content h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  font-family: Montserrat, sans-serif;
+}
+
+/* Text */
+.modal-content p {
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #fff;
+  font-family: Montserrat, sans-serif;
+}
+
+.modal-content label {
+  /* display: flex;
+  flex-direction: column;
+  color: #ccc; */
+  margin-bottom: 3px;
+  font-size: 1.2rem;
+  font-family: Montserrat, sans-serif;
+  font-weight: 500;
+  color: #949494;
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.modal-content input {
+  width: 100%;
+  border: 1px solid #949494;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: #fff;
+  outline: none;
+  font-family: Montserrat, sans-serif;
+  font-size: 1rem;
+  background: transparent;
+}
+
+/* Buttons */
+.modal-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-cancel,
+.btn-save,
+.btn-delete {
+  width: 90px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  font-family: Montserrat, sans-serif;
+  transition: background 0.2s ease;
+}
+
+.btn-cancel {
+  background: #ccc;
+  color: #333;
+}
+
+.btn-cancel:hover {
+  background: #b3b3b3;
+}
+
+.btn-delete {
+  background: #e63946;
+  color: #fff;
+}
+
+.btn-delete:hover {
+  background: #c53030;
+}
+
+.btn-save {
+  background: green;
+  color: #fff;
+}
+
+.btn-save:hover {
+  background: green;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

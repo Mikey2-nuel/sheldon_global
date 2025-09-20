@@ -1,0 +1,95 @@
+.all-investments-table-container {
+  background-color: transparent;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+.all-investments-table-container h3 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: Montserrat, sans-serif;
+  letter-spacing: 0;
+  color: #fff;
+  text-transform: uppercase;
+  text-align: left;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+button {
+  padding: 0.3rem 0.6rem;
+  background-color: #00bfff;
+  font-family: Montserrat, sans-serif;
+  border: none;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0099cc;
+}
+
+.pagination {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.pagination button {
+  padding: 0.4rem 0.8rem;
+  background-color: #2a2a2a;
+  font-family: Montserrat, sans-serif;
+  color: #ccc;
+  border: none;
+  border-radius: 4px;
+}
+
+.pagination .active {
+  background-color: #00bfff;
+  color: #fff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  table-layout: fixed;
+}
+
+thead {
+  background-color: transparent;
+}
+
+th, td {
+  padding: 10px 5px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  font-family: Montserrat, sans-serif;
+  letter-spacing: 0;
+  color: #fff;
+   width: 130px;
+  /* border: 1px solid green; */
+}
+
+th {
+    background-color: #0A0F1C;
+}
+
+td {
+    font-size: 12px;
+}
+
+tr:hover {
+  background-color: #0A0F1C;
+}
+
+td:last-child {
+  font-weight: bold;
+  color: #007b5e;
+}

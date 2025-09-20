@@ -1,0 +1,188 @@
+.referral-withdraw-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 30px;
+  box-shadow: 3px 4px 8px rgba(0, 0, 0, 0.6);
+}
+
+.referral-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px;
+}
+
+.referral-counter {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.referral-counter p {
+  color: #fff;
+  font-family: Montserrat, sans-serif;
+  font-size: 18px;
+}
+
+.referral-counter ul {
+    list-style-type: none;
+}
+
+.referral-counter ul li,
+.referral-counter .no-downlines {
+  color: #fff;
+  font-family: Montserrat, sans-serif;
+  font-size: 16px;
+}
+
+.withdrawal-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px;
+}
+
+.withdrawal-container p {
+  color: #fff;
+  font-family: Montserrat, sans-serif;
+  font-size: 18px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+}
+
+.withdrawal-container form,
+.referral-section .referral-input {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  padding: 20px;
+}
+
+.referral-section .referral-input {
+    padding-top: 35px;
+}
+
+.withdrawal-container form input,
+select,
+.referral-section .referral-input input {
+  width: 100%;
+  border: 1px solid #949494;;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: #fff;
+  outline: none;
+  font-family: Montserrat, sans-serif;
+  font-size: 1rem;
+  margin-bottom: 15px;
+  background: transparent;
+}
+
+.referral-section .referral-input input {
+    color: #949494;
+}
+
+.withdrawal-container form select option {
+  color: #fff;
+  background-color: #0a0f1c;
+}
+
+.withdrawal-container form input::placeholder {
+  color: #949494;
+}
+
+.withdrawal-container form button {
+  width: 100%;
+  font-family: Montserrat, sans-serif;
+}
+
+form input:focus {
+  outline: 1px solid #0a2540;
+}
+
+label {
+  margin-bottom: 3px;
+  font-size: 1.2rem;
+  font-family: Montserrat, sans-serif;
+  font-weight: 500;
+  color: #949494;
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.withdrawal-container button,
+.referral-section .referral-input button {
+  background-color: #1b213a;
+  color: white;
+  padding: 0.7rem 1.2rem;
+  font-family: Montserrat, sans-serif;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  white-space: nowrap;
+  border: none;
+  outline: none;
+  margin-bottom: 10px;
+}
+
+.withdrawal-container button:hover,
+.referral-section .referral-input button:hover {
+  background-color: #0f375f;
+}
+
+.list-of-referrals {
+      box-shadow: 3px 4px 8px rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+thead {
+  background-color: transparent;
+}
+
+th, td {
+  padding: 10px 5px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  font-family: Montserrat, sans-serif;
+  letter-spacing: 0;
+  color: #fff;
+  /* border: 1px solid green; */
+}
+
+th {
+    background-color: #0A0F1C;
+}
+
+td {
+    font-size: 12px;
+}
+
+tr:hover {
+  background-color: #0A0F1C;
+}
+
+td:last-child {
+  font-weight: bold;
+  color: #007b5e;
+}
+
+@media (max-width: 768px) {
+  .referral-withdraw-container {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+}

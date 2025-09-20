@@ -1,0 +1,354 @@
+.credit-card-hero {
+  background: linear-gradient(135deg, #002f6c, #0080ff);
+  height: 50vh;
+  padding-top: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.credit-card-hero img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  z-index: 1;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  z-index: 2;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.credit-card-hero h1 {
+  background: linear-gradient(135deg, #00FFD1, #FFD700);
+    -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 3rem;
+  font-family: Montserrat, sans-serif;
+  text-transform: uppercase;
+  font-weight: 700;
+  z-index: 3;
+}
+
+.credit-writeup {
+  background: #0a0f1c;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 90px 40px;
+}
+
+.credit-writeup h3 {
+  font-size: 30px;
+  font-family: Montserrat, sans-serif;
+  letter-spacing: 0;
+  color: #fff;
+  text-transform: capitalize;
+  margin-bottom: 30px;
+  margin-top: 0;
+}
+
+.credit-writeup p {
+  font-size: 14px;
+  font-family: Montserrat, sans-serif;
+  letter-spacing: 0;
+  color: #00ffd1;
+  margin-top: 0;
+  line-height: 2;
+  text-align: center;
+}
+
+.credit-writeup h5 {
+  font-size: 20px;
+  font-family: Montserrat, sans-serif;
+  letter-spacing: 0;
+  color: #fff;
+  text-transform: capitalize;
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+
+.credit-writeup .loans-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  gap: 20px;
+}
+
+.credit-writeup .loans-list .plan-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  position: relative;
+  list-style-type: none;
+  overflow: hidden;
+  box-shadow: 3px 4px 8px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+}
+
+.credit-writeup .loans-list .plan-card img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.credit-writeup .loans-list .plan-card .overrlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  z-index: 2;
+  background-color: rgba(0, 0, 0, 0.95);
+}
+
+.credit-writeup .loans-list .plan-card .plan-texts {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 40px 20px 20px 20px;
+  z-index: 3;
+}
+
+.credit-writeup .loans-list .plan-card .plan-texts .plan-text-head {
+  font-family: Montserrat, sans-serif;
+  font-size: 25px;
+  /* font-weight: 600; */
+  color: #00ffd1;
+  margin-bottom: 10px;
+}
+
+.credit-writeup .loans-list .plan-card .ideal {
+  width: 80%;
+  text-align: left;
+}
+
+.plan-button {
+  color: #00ffd1;
+  background-color: transparent;
+  border: 1px solid #00ffd1;
+  font-size: 15px;
+  font-family: Montserrat, sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 5px 8px;
+  border-radius: 5px;
+  outline: none;
+  cursor: pointer;
+
+  position: absolute;
+  bottom: 30px;
+  left: 36.5%;
+  justify-items: center;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out;
+}
+
+.credit-writeup .loans-list .plan-card p {
+  color: #fff;
+  font-family: Montserrat, sans-serif;
+  font-size: 16px;
+  margin-bottom: 10px;
+  line-height: 1.7;
+}
+
+.credit-writeup .loans-list .plan-card:hover .plan-button,
+.credit-writeup .loans-list .plan-card:active .plan-button {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes riseUp {
+  from {
+    transform: translateY(20px);
+    transition: transform 0.4s ease-in-out;
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    transition: transform 0.4s ease-in-out;
+    opacity: 1;
+  }
+}
+
+.bitcoin-starter-container {
+    height: 40vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.bitcoin-starter-container .bitcoin-starter-img-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 40vh;
+  width: 100%;
+  overflow: hidden;
+  z-index: 1;
+  object-fit: cover;
+}
+
+.bitcoin-starter-container .overlayy {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 40vh;
+  width: 100%;
+  overflow: hidden;
+  z-index: 3;
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.bitcoin-starter-container h2 {
+    z-index: 7;
+    font-size: 30px;
+    font-family: Montserrat, sans-serif;
+    letter-spacing: 0;
+    color: #fff;
+    text-transform: capitalize;
+    margin-bottom: 30px;
+}
+
+.bitcoin-starter-contents {
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0;
+}
+
+.bitcoin-starter-contents p {
+    color: #00FFD1;
+      font-family: Montserrat, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  width: 100%;
+  z-index: 7;
+}
+
+.bitcoin-starter-contents a {
+    text-decoration: none;
+  border: none;
+  border: 1px solid #00FFD1;
+  color: #00FFD1;
+  padding: 15px 25px;
+  font-family: Montserrat, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.bitcoin-starter-contents a:hover {
+    background-color: #00FFD1;
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+  .credit-card-hero {
+    height: 40vh;
+    padding-top: 150px;
+  }
+
+  .credit-card-hero h1 {
+    font-size: 2.5rem;
+    text-align: center;
+  }
+
+  .credit-writeup {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 40px;
+    gap: 20px;
+  }
+
+  .credit-writeup .loans-list {
+    grid-template-columns: 1fr 1fr;
+}
+
+  .bitcoin-starter-container h2 {
+    text-align: center;
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .credit-card-hero {
+    padding: 120px 20px 0 20px;
+    height: 35vh;
+  }
+
+  .credit-card-hero h1 {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .credit-writeup {
+    padding: 80px 20px;
+    gap: 20px;
+  }
+
+  .credit-cont-1 {
+    padding: 15px;
+    height: 330px;
+  }
+
+  .credit-writeup h3 {
+    font-size: 30px;
+}
+
+  .credit-writeup .loans-list {
+    grid-template-columns: 1fr;
+}
+
+.credit-writeup .loans-list .plan-card .plan-texts {
+    align-items: center;
+}
+
+.credit-writeup .loans-list .plan-card .ideal {
+    text-align: center;
+}
+}
+
+@media (max-width: 480px) {
+.credit-text .icon-header h3 {
+    font-size: 25px;
+}
+
+.credit-text p {
+    font-size: 14px;
+}
+}

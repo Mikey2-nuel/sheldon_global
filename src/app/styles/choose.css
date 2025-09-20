@@ -1,0 +1,165 @@
+.choose-container {
+    background: #1B213A;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 140px;
+}
+
+.choose-container h3 {
+    font-size: 30px;
+    font-family: Montserrat, sans-serif;
+    letter-spacing: 0;
+    background: #fff;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    text-transform: capitalize;
+    margin-bottom: 80px;
+    margin-top: 0;
+}
+
+.choose-container .choose-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    padding: 10px 40px;
+    gap: 80px 40px;
+    width: 100%;
+}
+
+.choose-container .choose-list ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 30px;
+    padding: 0;
+    list-style-type: none;
+    cursor: pointer;
+    width: 300px;
+    height: 190px;
+    padding: 15px;
+    background-color: #0A2540;
+    border-radius: 0 40px 40px 40px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 2px 4px 0px;
+}
+
+.choose-container .choose-list ul .choose-img {
+    width: 80px;
+    height: 80px;
+    margin-top: -60px;
+    background-color: #FFD700;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.choose-container .choose-list ul li {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #0A2540;
+      color: #00FFD1;
+  font-family: Montserrat, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.choose-container .choose-list ul:hover li,
+.choose-container .choose-list ul:active li {
+    opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes riseUp {
+  from {
+    transform: translateY(20px);
+    transition: transform 0.4s ease-in-out;
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    transition: transform 0.4s ease-in-out;
+    opacity: 1;
+  }
+}
+
+.choose-container .choose-list ul li a {
+    text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.choose-container .choose-list ul li span {
+  color: #fff;
+  font-family: Montserrat, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .choose-container {
+    padding: 70px 40px;
+}
+
+.choose-container h3 {
+    font-size: 25px;
+}
+
+  .choose-container .choose-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 10px 40px;
+    gap: 80px 40px;
+    width: 100%;
+}
+
+.choose-container .choose-list ul {
+    gap: 30px;
+    width: 270px;
+    height: 180px;
+}
+
+.choose-container .choose-list ul .choose-img {
+    width: 60px;
+    height: 60px;
+    margin-top: -40px;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.choose-container .choose-list ul .choose-img img {
+  width: 40px;
+  height: 40px;
+}
+
+.choose-container .choose-list ul li {
+    font-size: 14px;
+}
+
+.choose-container .choose-list ul li span {
+    font-size: 12px;
+}
+}
+
+@media (max-width: 640px) {
+  .choose-container {
+    padding: 70px 40px;
+}
+
+  .choose-container .choose-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 2px;
+    gap: 80px 40px;
+    width: 100%;
+}
+}

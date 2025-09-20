@@ -1,0 +1,117 @@
+.about-us-container {
+    background: #1B213A;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 120px 80px;
+    gap: 80px;
+}
+
+.img-cont {
+    width: 400px;
+    height: 400px;
+    background-color: #0A0F1C;
+    transform: rotate(-25deg);
+    border-radius: 20px;
+}
+
+.img-cont img {
+    transform: rotate(15deg);
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.about-contents h3 {
+    font-size: 16px;
+    font-family: Montserrat, sans-serif;
+    letter-spacing: 0;
+    background: #00FFD1;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    text-transform: uppercase;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.about-contents h2 {
+    font-size: 22px;
+    font-family: Montserrat, sans-serif;
+    letter-spacing: 0;
+    background: #fff;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    text-transform: capitalize;
+    margin-bottom: 15px;
+    margin-top: 0;
+}
+
+.about-contents p {
+    font-size: 18px;
+    font-family: Montserrat, sans-serif;
+    letter-spacing: 0;
+    background: #00FFD1;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    text-transform: capitalize;
+    margin-top: 0;
+    line-height: 2;
+}
+
+@media (max-width: 768px) {
+  .about-us-container {
+    flex-direction: column;
+    justify-content: center;
+    padding: 120px 80px;
+    gap: 80px;
+}
+
+.about-contents h2 {
+    font-size: 20px;
+    font-family: Montserrat, sans-serif;
+    letter-spacing: 0;
+    background: #fff;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-transform: capitalize;
+    margin-bottom: 15px;
+    margin-top: 0;
+}
+
+.about-contents p {
+    font-size: 16px;
+}
+}
+
+@media (max-width: 640px) {
+    .about-us-container {
+    padding: 80px 20px;
+}
+
+  .img-cont {
+    width: 300px;
+    height: 300px;
+    background-color: #0A0F1C;
+    transform: rotate(-25deg);
+    border-radius: 20px;
+}
+
+  .img-cont img {
+    width: 300px;
+    height: 300px;
+}
+}
+
+@media (max-width: 480px) {
+  .img-cont {
+    width: 260px;
+    height: 260px;
+    background-color: #0A0F1C;
+    transform: rotate(-25deg);
+    border-radius: 20px;
+}
+
+  .img-cont img {
+    width: 260px;
+    height: 260px;
+}
+}

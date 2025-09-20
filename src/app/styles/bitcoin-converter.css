@@ -1,0 +1,84 @@
+.bitcoin-converter-container {
+    height: 60vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.bitcoin-converter-container h2 {
+    z-index: 5;
+    font-size: 30px;
+    font-family: Montserrat, sans-serif;
+    letter-spacing: 0;
+    color: #fff;
+    text-transform: capitalize;
+    margin-bottom: 30px;
+}
+
+.bitcoin-converter-container .bitcoin-conv-img-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 60vh;
+  width: 100%;
+  overflow: hidden;
+  z-index: 1;
+  object-fit: cover;
+}
+
+.bitcoin-converter-container .overlayy {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 60vh;
+  width: 100%;
+  overflow: hidden;
+  z-index: 3;
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.bitcoin-conv-contents {
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 0;
+}
+
+.bitcoin-conv-contents label, 
+.bitcoin-conv-contents label p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    color: #00FFD1;
+      font-family: Montserrat, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  width: 100%;
+}
+
+.bitcoin-conv-contents label input, select {
+        border: 1px solid #ccc;
+    padding: 3px 8px;
+    border-radius: 5px;
+    color: #333;
+    outline: none;
+    font-family: Montserrat, sans-serif;
+    font-size: 15px;
+}
+
+.bitcoin-conv-contents .center-me {
+    text-align: center;
+    gap: 20px;
+    color: #00FFD1;
+      font-family: Montserrat, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  width: 100%;
+}

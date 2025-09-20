@@ -1,0 +1,204 @@
+.crypto-dashboard {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+  padding-top: 15px;
+  gap: 30px;
+}
+
+.header-greeting {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header-greeting h1 {
+    font-size: 26px;
+    font-family: Montserrat, sans-serif;
+    letter-spacing: 0;
+    background: linear-gradient(180deg, #FFD700, #00ffd1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    text-transform: uppercase;
+}
+
+.crypto-dashboard h2 {
+  font-size: 20px;
+  font-weight: 700;
+  font-family: Montserrat, sans-serif;
+  letter-spacing: 0;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.crypto-dashboard-container {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); /* 6 columns for flexible placement */
+  gap: 20px;
+  width: 100%;
+}
+
+/* Row 1: 2 cards centered */
+.crypto-card:nth-child(1) {
+  grid-column: 1 / span 3;
+  grid-row: 1;
+  background: #2e8b57;
+}
+.crypto-card:nth-child(2) {
+  grid-column: 4 / span 3;
+  grid-row: 1;
+  background: #191970;
+}
+
+/* Row 2: 3 cards evenly spaced */
+.crypto-card:nth-child(3) {
+  grid-column: 1 / span 3;
+  grid-row: 2;
+  background: #8b0000;
+}
+.crypto-card:nth-child(4) {
+  grid-column: 4 / span 3;
+  grid-row: 2;
+  background: #6a5c55;
+}
+
+.crypto-card:nth-child(5) {
+  grid-column: 5 / span 2;
+  grid-row: 2;
+  background: #468189;
+}
+
+/* Row 3: 3 cards evenly spaced */
+.crypto-card:nth-child(6) {
+  grid-column: 1 / span 2;
+  grid-row: 3;
+  background: #1c4d3f;
+}
+.crypto-card:nth-child(7) {
+  grid-column: 3 / span 2;
+  grid-row: 3;
+  background: #d4af37;
+}
+.crypto-card:nth-child(8) {
+  grid-column: 5 / span 2;
+  grid-row: 3;
+  background: #3b0a2a;
+}
+
+/* Row 4: 2 cards centered */
+.crypto-card:nth-child(9) {
+  grid-column: 1 / span 3;
+  grid-row: 4;
+  background: #800020;
+}
+.crypto-card:nth-child(10) {
+  grid-column: 4 / span 3;
+  grid-row: 4;
+  background: #3e9a78;
+}
+
+.crypto-card {
+  background-color: #0d1324;
+  color: white;
+  border-radius: 12px;
+  padding: 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.crypto-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.coin-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.coin-logo {
+  width: 32px;
+  height: 32px;
+}
+
+.coin-name {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.coin-balance {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.card-body {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dollar-value {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #00ffcc;
+}
+
+.invest-button {
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  outline: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-family: Montserrat, sans-serif;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.invest-button:hover {
+  background-color: #005fa3;
+}
+
+@media (max-width: 640px) {
+  .crypto-dashboard-container {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); /* 6 columns for flexible placement */
+  gap: 20px;
+  width: 100%;
+}
+
+/* Row 1: 2 cards centered */
+.crypto-card:nth-child(1) {
+  grid-column: 1 / span 6;
+  grid-row: 1;
+  background: #2e8b57;
+}
+.crypto-card:nth-child(2) {
+  grid-column: 1 / span 6;
+  grid-row: 2;
+  background: #191970;
+}
+
+/* Row 2: 3 cards evenly spaced */
+.crypto-card:nth-child(3) {
+  grid-column: 1 / span 6;
+  grid-row: 3;
+  background: #8b0000;
+}
+.crypto-card:nth-child(4) {
+  grid-column: 1 / span 6;
+  grid-row: 4;
+  background: #6a5c55;
+}
+}
