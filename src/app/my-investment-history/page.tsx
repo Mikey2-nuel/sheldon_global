@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import UserDashboardLayout from "../pages/user-dashboard-layout/page";
+import UserDashboardLayout from "../user-dashboard-layout/layout";
 import "../styles/my-investment-history.css";
 
 type InvestmentRecord = {

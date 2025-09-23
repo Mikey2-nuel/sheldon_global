@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import AdminDashboardLayout from "../admin-dashboard-layout/page";
+import AdminDashboardLayout from "../admin-dashboard-layout/layout";
 import "../styles/account.css";
 
 type SecuritySettings = {

@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import { jwtDecode } from "jwt-decode";
-import UserDashboardLayout from "../pages/user-dashboard-layout/page";
+import UserDashboardLayout from "../user-dashboard-layout/layout";
 import "../styles/withdrawal-history.css";
 
 type WithdrawalRecord = {

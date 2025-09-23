@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import AdminDashboardLayout from "../admin-dashboard-layout/page";
+import AdminDashboardLayout from "../admin-dashboard-layout/layout";
 import "../styles/invest.css";
 
 type Plan = {

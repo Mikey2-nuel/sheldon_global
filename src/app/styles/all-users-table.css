@@ -78,6 +78,10 @@ td {
   /* border: 1px solid green; */
 }
 
+th:nth-child(3), td:nth-child(3) {
+  width: 250px;
+}
+
 th {
   background-color: #0a0f1c;
 }

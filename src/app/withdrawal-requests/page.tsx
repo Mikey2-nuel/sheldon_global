@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 import { toast, ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-import AdminDashboardLayout from "../admin-dashboard-layout/page";
+import AdminDashboardLayout from "../admin-dashboard-layout/layout";
 import "../styles/withdrawal-requests.css";
 
 type WithdrawalRequest = {

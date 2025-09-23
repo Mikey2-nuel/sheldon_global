@@ -1,7 +1,7 @@
 "use client";
 import Sidebar from "@/app/components/sidebar";
 import Header from "@/app/components/account-header";
-import "../../styles/user-dashboard-layout.css";
+import "../styles/user-dashboard-layout.css";
 
 export default function UserDashboardLayout({
   children,

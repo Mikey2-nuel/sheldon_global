@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import UserDashboardLayout from "../pages/user-dashboard-layout/page";
+import UserDashboardLayout from "../user-dashboard-layout/layout";
 import "../styles/invest.css";
 
 type Plan = {

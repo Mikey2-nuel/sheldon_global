@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { useParams, useRouter } from "next/navigation";
-import AdminDashboardLayout from "@/app/admin-dashboard-layout/page";
+import AdminDashboardLayout from "@/app/admin-dashboard-layout/layout";
 import "../../styles/account.css";
 
 type Plan = {

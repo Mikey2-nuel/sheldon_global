@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { useParams } from "next/navigation";
-import UserDashboardLayout from "@/app/pages/user-dashboard-layout/page";
+import UserDashboardLayout from "@/app/user-dashboard-layout/layout";
 import "../../styles/invest-slug.css";
 
 type Plan = {

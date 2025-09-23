@@ -2,7 +2,7 @@
 import { useState, useEffect } from "react";
 import { useRouter } from "next/router";
 import Image from "next/image";
-import AdminDashboardLayout from "../admin-dashboard-layout/page";
+import AdminDashboardLayout from "../admin-dashboard-layout/layout";
 import "../styles/admin-overview.css";
 
 export default function AdminOverallOverview() {
@@ -11,7 +11,6 @@ const [totalInvested, setTotalInvested] = useState(3);
 const [requestedWithdrawal, setRequestedWithdrawal] = useState(1);
 const [totalAmountWithdrawn, setTotalAmountWithdrawn] = useState(30000);
 const [totalAmountDeposited, setTotalAmountDeposited] = useState(50000);
-  //   const router = useRouter();
 
   useEffect(() => {
   async function fetchDashboardMetrics() {
@@ -81,7 +80,6 @@ const [totalAmountDeposited, setTotalAmountDeposited] = useState(50000);
         <div className="admin-overview-dashboard-container">
             <div
               className="admin-overview-card"
-              //   onClick={() => handleCardClick(coin.symbol)}
             >
               <div className="card-header">
                 <div className="coin-info">
@@ -97,7 +95,6 @@ const [totalAmountDeposited, setTotalAmountDeposited] = useState(50000);
 
             <div
               className="admin-overview-card"
-              //   onClick={() => handleCardClick(coin.symbol)}
             >
               <div className="card-header">
                 <div className="coin-info">
@@ -113,7 +110,6 @@ const [totalAmountDeposited, setTotalAmountDeposited] = useState(50000);
             
             <div
               className="admin-overview-card"
-              //   onClick={() => handleCardClick(coin.symbol)}
             >
               <div className="card-header">
                 <div className="coin-info">
@@ -129,7 +125,6 @@ const [totalAmountDeposited, setTotalAmountDeposited] = useState(50000);
 
             <div
               className="admin-overview-card"
-              //   onClick={() => handleCardClick(coin.symbol)}
             >
               <div className="card-header">
                 <div className="coin-info">
@@ -145,7 +140,6 @@ const [totalAmountDeposited, setTotalAmountDeposited] = useState(50000);
 
             <div
               className="admin-overview-card"
-              //   onClick={() => handleCardClick(coin.symbol)}
             >
               <div className="card-header">
                 <div className="coin-info">

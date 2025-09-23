@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { toast, ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import { jwtDecode } from "jwt-decode";
-import UserDashboardLayout from "@/app/pages/user-dashboard-layout/page";
+import UserDashboardLayout from "@/app/user-dashboard-layout/layout";
 import "../styles/withdrawal.css";
 
 type Investment = {
@@ -18,6 +18,11 @@ type Balance = {
   amount: number;
 };
 
+type Currency = {
+  symbol: string;
+  wallet_address: string;
+};
+
 type DecodedToken = {
   userId?: number;
   id?: number;
@@ -25,7 +30,8 @@ type DecodedToken = {
 };
 
 export default function Withdrawal() {
-  const [currency, setCurrency] = useState("");
+  const [currencies, setCurrencies] = useState<Currency[]>([]);
+  const [currency, setCurrency] = useState<string>("");
   const [amount, setAmount] = useState("");
   const [wallet, setWallet] = useState("");
   const [loading, setLoading] = useState(false);
@@ -63,30 +69,33 @@ export default function Withdrawal() {
     try {
       const [currencyRes, investmentRes] = await Promise.all([
         fetch("http://localhost:8000/api/user/currencies"),
-        fetch(`http://localhost:8000/api/investment/user/${userId}/investments`, {
-          headers: {
-            Authorization: `Bearer ${token}`,
-          },
-        }),
+        fetch(
+          `http://localhost:8000/api/investment/user/${userId}/investments`,
+          {
+            headers: {
+              Authorization: `Bearer ${token}`,
+            },
+          }
+        ),
       ]);
 
-      const supportedCurrencies: string[] = await currencyRes.json();
+      const supportedCurrencies: Currency[] = await currencyRes.json();
       const investments: Investment[] = await investmentRes.json();
 
       const confirmed = investments.filter((inv) => inv.status === "confirmed");
 
       const grouped: Record<string, number> = {};
-      supportedCurrencies.forEach((symbol) => {
-        grouped[symbol] = 0;
+      supportedCurrencies.forEach((c) => {
+        grouped[c.symbol] = 0;
       });
 
       confirmed.forEach((inv) => {
         grouped[inv.currency] += Number(inv.amount);
       });
 
-      const balancesArray: Balance[] = supportedCurrencies.map((symbol) => ({
-        currency: symbol,
-        amount: grouped[symbol] || 0,
+      const balancesArray: Balance[] = supportedCurrencies.map((c) => ({
+        currency: c.symbol,
+        amount: grouped[c.symbol] || 0,
       }));
 
       setBalances(balancesArray);
@@ -108,10 +117,12 @@ export default function Withdrawal() {
     const token = localStorage.getItem("token");
 
     if (!currency) return toast.error("Select a valid currency.");
-    if (!amount || parsedAmount <= 0) return toast.error("Enter a valid amount.");
+    if (!amount || parsedAmount <= 0)
+      return toast.error("Enter a valid amount.");
     if (availableBalance !== null && parsedAmount > availableBalance)
       return toast.error("Amount exceeds available balance.");
-    if (!wallet || wallet.length < 10) return toast.error("Enter a valid wallet address.");
+    if (!wallet || wallet.length < 10)
+      return toast.error("Enter a valid wallet address.");
     if (!token) return toast.error("Authentication token missing.");
 
     setLoading(true);
@@ -155,11 +166,14 @@ export default function Withdrawal() {
         <form onSubmit={handleSubmit} style={{ marginTop: "20px" }}>
           <label>
             Select Currency:
-            <select value={currency} onChange={(e) => setCurrency(e.target.value)}>
+            <select
+              value={currency}
+              onChange={(e) => setCurrency(e.target.value)}
+            >
               <option value="">-- Select a currency --</option>
-              {balances.map((b) => (
-                <option key={b.currency} value={b.currency}>
-                  {b.currency}
+              {currencies.map((c) => (
+                <option key={c.symbol} value={c.symbol}>
+                  {c.symbol}
                 </option>
               ))}
             </select>
@@ -197,7 +211,11 @@ export default function Withdrawal() {
             />
           </label>
 
-          <button type="submit" disabled={loading} style={{ marginTop: "10px" }}>
+          <button
+            type="submit"
+            disabled={loading}
+            style={{ marginTop: "10px" }}
+          >
             {loading ? "Submitting..." : "Proceed"}
           </button>
         </form>

@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import AdminDashboardLayout from "../admin-dashboard-layout/page";
+import AdminDashboardLayout from "../admin-dashboard-layout/layout";
 import toast from "react-hot-toast";
 import "../styles/all-users-table.css";
 
@@ -18,12 +18,17 @@ type UserRecord = {
   balances: Balance[];
 };
 
+type Currency = {
+  symbol: string;
+  wallet_address: string;
+};
+
 const USERS_PER_PAGE = 10;
 
 export default function AllUsersTable() {
   const [currentPage, setCurrentPage] = useState(1);
   const [allActiveUsers, setAllActiveUsers] = useState<UserRecord[]>([]);
-  const [currencies, setCurrencies] = useState<string[]>([]);
+  const [currencies, setCurrencies] = useState<Currency[]>([]);
   const [loading, setLoading] = useState(true);
   const [confirmDeleteId, setConfirmDeleteId] = useState<number | null>(null);
 
@@ -58,7 +63,9 @@ export default function AllUsersTable() {
       ]);
 
       const users = await userRes.json();
-      const currencySymbols: string[] = await currencyRes.json();
+      const currencySymbols: Currency[] = await currencyRes.json();
+      console.log("currencies:", currencySymbols);
+
       setCurrencies(currencySymbols);
 
       const enrichedUsers = await Promise.all(
@@ -69,12 +76,12 @@ export default function AllUsersTable() {
             );
             const balances = await balanceRes.json();
 
-            const normalizedBalances = currencySymbols.map((symbol) => {
+            const normalizedBalances = currencySymbols.map((c) => {
               const match = balances.find(
-                (b: Balance) => b.currency === symbol
+                (b: Balance) => b.currency === c.symbol
               );
               return {
-                currency: symbol,
+                currency: c.symbol,
                 amount: match ? match.amount : 0,
               };
             });
@@ -222,7 +229,7 @@ export default function AllUsersTable() {
                 <th>Last Name</th>
                 <th>Email</th>
                 {currencies.map((currency) => (
-                  <th key={currency}>{currency.toUpperCase()}</th>
+                  <th key={currency.symbol}>{currency.symbol.toUpperCase()}</th>
                 ))}
                 <th>Edit</th>
                 <th>Credit</th>
@@ -395,10 +402,8 @@ export default function AllUsersTable() {
                 value={selectedCurrency}
                 onChange={(e) => setSelectedCurrency(e.target.value)}
               >
-                {currencies.map((symbol) => (
-                  <option key={symbol} value={symbol}>
-                    {symbol}
-                  </option>
+                {currencies.map((currency) => (
+                  <th key={currency.symbol}>{currency.symbol.toUpperCase()}</th>
                 ))}
               </select>
             </label>

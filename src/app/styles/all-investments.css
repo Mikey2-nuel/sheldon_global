@@ -74,7 +74,10 @@ th, td {
   letter-spacing: 0;
   color: #fff;
    width: 130px;
-  /* border: 1px solid green; */
+}
+
+th:nth-child(1), td:nth-child(1) {
+  width: 250px;
 }
 
 th {

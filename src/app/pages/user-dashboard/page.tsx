@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import UserDashboardLayout from "../user-dashboard-layout/page";
+import UserDashboardLayout from "../../user-dashboard-layout/layout";
 import "../../styles/list-of-available-crypto.css";
 import { jwtDecode } from "jwt-decode";
 

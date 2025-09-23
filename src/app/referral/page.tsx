@@ -1,7 +1,7 @@
 "use client";
 import React from "react";
 import { useState } from "react";
-import UserDashboardLayout from "../pages/user-dashboard-layout/page";
+import UserDashboardLayout from "../user-dashboard-layout/layout";
 import "../styles/referral.css";
 
 export default function ReferralSection() {
